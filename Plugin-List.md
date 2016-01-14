@@ -1,10 +1,8 @@
 Bellow is a full list of plugins and what needs done.
 
-[b]dontshout[/b]
-[list]
+# dontshout
 [*] Automatically converts all caps to lowercase.
 [*] Inserts proper punctuation when removing caps.
-[/list]
 
 [b]nd_disconnect[/b]
 [list]
