@@ -35,6 +35,10 @@ Bellow is a full list of plugins and what needs done.
 
 [*] Afew things are broke/incomplete and need fixed.
 
+# nd_translation_updater
+[*] Pushes language translations to server.
+
+[*] Notifies clients when updating.
 
 # nd_welcome
 [*] Welcomes people to the server.
