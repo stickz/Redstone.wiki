@@ -26,7 +26,7 @@ Bellow is a full list of plugins and what needs done.
 
 [*] Allows server moderators communicate with people in different languages.
 
-[*] One of the most important to be translated (see instructions [url=http://steamcommunity.com/groups/NDBattleSoc/discussions/0/451850468369717745/#c451850468369744769]here[/url])
+[*] One of the most important to be translated (see instructions bellow) http://steamcommunity.com/groups/NDBattleSoc/discussions/0/451850468369717745/#c451850468369744769
 
 # nd_superlogs
 [*] Adds logging features to enhance server statistics.
